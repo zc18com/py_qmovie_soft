@@ -1,0 +1,5 @@
+PyQt5==5.15.10
+PyQt5-Qt5==5.15.2
+python-vlc==3.0.21203
+pysrt==1.1.2
+chardet==5.2.0
